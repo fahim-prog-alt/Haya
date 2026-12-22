@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090609">
+<title>HAYA COLLECTION STORE | Fashion • Style • Elegance</title>
+<style>
+:root{--black:#080609;--panel:#151018;--panel2:#21152a;--gold:#f4ca68;--gold2:#bd8730;--purple:#8e20d4;--pink:#d946ef;--white:#fff;--muted:#c9bdca;--line:#61452a;--green:#29c765}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 0 20%,#35104b 0,transparent 28%),radial-gradient(ellipse at 100% 65%,#321044 0,transparent 26%),var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}
+.promo{text-align:center;padding:8px 12px;background:linear-gradient(90deg,#40105c,#100b13,#40105c);color:#ffe6a3;font-size:12px;letter-spacing:1.3px;border-bottom:1px solid var(--gold2)}
+.header{position:sticky;top:0;z-index:20;background:#080609ed;backdrop-filter:blur(12px);border-bottom:1px solid #73532c}
+.topbar{max-width:1500px;margin:auto;padding:12px 3%;display:grid;grid-template-columns:minmax(210px,1.1fr) minmax(220px,1fr) auto;gap:20px;align-items:center}
+.brand{display:flex;align-items:center;gap:10px;min-width:0}.brandmark{display:none}.brandlogo{width:min(310px,32vw);height:82px;object-fit:contain;filter:drop-shadow(0 5px 12px #d99a27aa)}.brandname{font:clamp(22px,3vw,42px)/.9 Georgia,serif;letter-spacing:2px;color:#ffe4a0;text-shadow:0 2px 12px #a66c20}.brandname small{display:block;font: bold 12px Arial;letter-spacing:3px;color:#fff;margin-top:6px}.brandname em{display:block;font:italic 13px Georgia;color:var(--gold);letter-spacing:1px;margin-top:5px}
+.search{display:flex;border:1px solid #bca16e;border-radius:30px;overflow:hidden;background:#211c23;min-width:0}.search input{min-width:0;flex:1;background:transparent;border:0;color:white;padding:13px 16px;outline:none}.search button{border:0;background:linear-gradient(#ffe69b,#d89d2c);color:#1b1004;font-weight:bold;padding:0 20px}
+.tools{display:flex;align-items:center;gap:10px}.tools select,.toolbtn{background:#100d12;color:#fff;border:1px solid #8d754d;border-radius:24px;padding:10px 12px;font-size:12px}.toolbtn{white-space:nowrap}.count{color:#fff;background:#c71931;border-radius:20px;padding:2px 6px;font-size:10px;margin-left:3px}
+.nav{display:flex;justify-content:center;gap:0;align-items:center;flex-wrap:wrap;border-top:1px solid #2d222c;padding:0 2%;background:#100b11}.nav a,.nav button{padding:13px 15px;font-size:13px;color:#fff;background:none;border:0}.nav a:hover,.nav button:hover{color:var(--gold);background:#2a1a2e}.nav .dashboard{margin:4px 0 4px 12px;border:1px solid #c75cff;border-radius:24px;background:linear-gradient(90deg,#6b10a6,#33055e);box-shadow:0 0 14px #9b27db;padding:10px 18px}
+.hero{max-width:1500px;width:96%;min-height:390px;margin:16px auto 12px;border:1px solid #9b7137;border-radius:10px;overflow:hidden;position:relative;display:grid;grid-template-columns:1fr 1.15fr 1fr;align-items:center;background:linear-gradient(90deg,#090609d9,#0906095c,#090609d9),url('https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1800&q=85') center/cover}
+.heroSide{height:100%;display:flex;align-items:end;justify-content:center;padding:25px;color:#ffe8b1;font:italic clamp(20px,3vw,34px) Georgia;text-shadow:0 2px 12px #000;text-align:center}.heroSide.left{background:linear-gradient(90deg,#08060977,transparent)}.heroSide.right{background:linear-gradient(270deg,#08060977,transparent)}
+.heroCenter{text-align:center;padding:25px 10px}.crown{font-size:45px;color:var(--gold);filter:drop-shadow(0 0 12px #e7a82d)}.heroCenter h1{font:clamp(42px,6vw,76px)/.9 Georgia,serif;color:#ffe4a0;margin:8px 0;text-shadow:0 3px 15px #000}.heroCenter h2{font:clamp(20px,3vw,34px) Georgia;margin:0;color:#fff}.tagline{font:italic 18px Georgia;color:var(--gold);margin:8px 0 18px}.ribbon{display:inline-block;background:linear-gradient(90deg,#9b671f,#ffe7a0,#a56a1e);color:#201302;padding:10px 24px;font-weight:bold;clip-path:polygon(4% 0,96% 0,100% 50%,96% 100%,4% 100%,0 50%)}.goldbtn{display:inline-block;border:2px solid var(--gold);border-radius:30px;padding:12px 28px;color:#ffe8a8;font-weight:bold;margin-top:17px;background:#100b11a8}.goldbtn:hover{background:var(--gold);color:#160d04}.goldbtn,.buy,.add,.viewall,.primary,.dashboard,.floatchat button{transition:transform .18s,box-shadow .18s,filter .18s;box-shadow:0 5px 0 #5a3514,0 9px 18px #0008}.goldbtn:hover,.buy:hover,.add:hover,.viewall:hover,.primary:hover,.dashboard:hover,.floatchat button:hover{transform:translateY(-3px);filter:brightness(1.12);box-shadow:0 8px 0 #5a3514,0 13px 22px #0009}.goldbtn:active,.buy:active,.add:active,.viewall:active,.primary:active,.dashboard:active,.floatchat button:active{transform:translateY(2px);box-shadow:0 2px 0 #5a3514,0 4px 9px #0008}
+.benefits{max-width:1450px;margin:10px auto 25px;padding:0 3%;display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.benefit{border:1px solid #9b7137;border-radius:12px;padding:12px 8px;text-align:center;background:linear-gradient(120deg,#1c151d,#090609);font-size:12px}.benefit b{display:block;color:#ffe2a0;margin-bottom:5px}.benefit span{font-size:21px;display:block;margin-bottom:4px}
+.section{max-width:1450px;width:94%;margin:30px auto 42px}.sectionTitle{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:18px;border-bottom:1px solid #8b672e;padding-bottom:10px}.sectionTitle h2{font:clamp(23px,3vw,32px) Georgia;margin:0;color:#ffe8b0}.viewall{border:1px solid #c43dff;color:white;background:#39045d;border-radius:24px;padding:9px 18px}
+.categories{display:grid;grid-template-columns:repeat(9,minmax(85px,1fr));gap:14px}.category{border:0;background:transparent;color:#fff;text-align:center;min-width:0}.category img{width:min(112px,100%);aspect-ratio:1;border-radius:50%;object-fit:cover;border:3px solid #f3cd77;padding:3px;background:#2a142d;box-shadow:0 0 14px #e4ad45aa;transition:.2s}.category:hover img{transform:translateY(-5px);box-shadow:0 0 20px #d04bff}.category span{display:block;font-size:12px;margin-top:8px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px}.filter{background:#1c1420;border:1px solid #72542e;color:#fff;border-radius:22px;padding:9px 15px;font-size:12px}.filter.active{background:linear-gradient(90deg,#a56d24,#f2d27b);color:#160d05;border-color:#f6d887;font-weight:bold}
+.products{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px}.product{background:#f4eef5;color:#1c1420;border:2px solid #d9c8dd;border-radius:15px;overflow:hidden;position:relative;box-shadow:0 7px 22px #0007;transition:.2s}.product:hover{transform:translateY(-5px);box-shadow:0 12px 30px #a63bd955}.photo{height:230px;position:relative;background:#e9e0e9}.photo img{width:100%;height:100%;object-fit:cover}.discount{position:absolute;left:9px;top:9px;background:#d51f36;color:#fff;padding:6px 9px;border-radius:18px;font-size:11px;font-weight:bold}.wish{position:absolute;right:9px;top:8px;border:0;border-radius:50%;width:34px;height:34px;background:#fff;color:#181018;font-size:19px}.wish.on{color:#e31b4b}.pinfo{padding:12px}.pinfo h3{font:17px Georgia;margin:0 0 6px}.pinfo p{font-size:11px;color:#665b69;margin:0 0 9px;min-height:26px}.price{font-weight:bold;color:#3a1745}.oldprice{font-size:11px;color:#847b85;text-decoration:line-through;margin-left:6px}.buyrow{display:flex;gap:7px;margin-top:10px}.buy{flex:1;background:#100b13;color:#ffe6a0;padding:10px 7px;border-radius:7px;font-size:11px;font-weight:bold;border:1px solid #9d7437}.buy:hover{background:#4d0872}.add{width:38px;background:#f0d28b;border:0;border-radius:7px;font-size:18px;color:#241604}
+.empty{grid-column:1/-1;text-align:center;padding:30px;color:var(--muted)}
+.footer{border-top:1px solid #72552e;background:#0a080b;padding:35px 5%;display:grid;grid-template-columns:2fr 1fr 1fr;gap:25px;color:#fff}.footer h3{color:#ffe4a0;font:23px Georgia}.footer p{font-size:12px;color:#c8bdc9;line-height:1.8}
+.floatchat{position:fixed;right:18px;bottom:18px;z-index:15;display:flex;gap:9px;align-items:center}.floatchat button{border:0;border-radius:28px;background:#19b85a;color:white;padding:14px 18px;font-weight:bold;box-shadow:0 4px 18px #0008}
+.overlay{display:none;position:fixed;inset:0;background:#000b;z-index:50;align-items:center;justify-content:center;padding:14px}.panel{width:min(620px,100%);max-height:92vh;overflow:auto;background:#f8f2f8;color:#211525;border:2px solid #c99b4c;border-radius:14px;padding:22px;box-shadow:0 20px 70px #0009}.panelhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #d8c8d9;padding-bottom:10px}.panelhead h2{font:26px Georgia;margin:0}.close{background:none;border:0;font-size:27px;color:#25152b}.field{display:block;margin:13px 0;font-size:12px;font-weight:bold;color:#493b4c}.field input,.field select,.field textarea{display:block;width:100%;margin-top:6px;padding:12px;border:1px solid #c8b8cb;border-radius:7px;background:#fff;color:#211525}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.primary{background:linear-gradient(90deg,#37104d,#8117a7);color:#fff;border:0;border-radius:8px;padding:13px 16px;font-weight:bold;width:100%;margin-top:9px}.secondary{background:#211525;color:#fff;border:0;border-radius:7px;padding:9px 12px}.hint{font-size:11px;color:#756979;line-height:1.5}.cartline{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid #ddd0df;padding:12px 0;font-size:13px}.cartline button{border:0;background:#eaddeb;border-radius:5px;padding:4px 8px}.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#f5d58c;color:#211302;padding:12px 18px;border-radius:25px;z-index:80;display:none;font-weight:bold;font-size:13px;box-shadow:0 4px 20px #0008}
+@media(max-width:1050px){.topbar{grid-template-columns:1fr 1.2fr}.tools{grid-column:1/-1;justify-content:center}.categories{grid-template-columns:repeat(5,1fr)}.products{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:650px){.topbar{grid-template-columns:1fr;gap:10px;padding:10px 4%}.brand{justify-content:center}.brandmark{font-size:30px}.brandname{font-size:28px}.brandlogo{width:230px;height:65px}.tools{gap:5px;flex-wrap:wrap}.tools select,.toolbtn{padding:8px;font-size:11px}.nav{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap}.nav a,.nav button{white-space:nowrap;padding:12px 11px}.nav .dashboard{margin-left:4px}.hero{grid-template-columns:1fr;min-height:350px;background-position:center}.heroSide{display:none}.heroCenter{padding:35px 12px}.benefits{grid-template-columns:repeat(2,1fr)}.benefit:last-child{grid-column:1/-1}.categories{grid-template-columns:repeat(3,1fr);gap:13px}.category img{width:90px}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.photo{height:190px}.pinfo{padding:9px}.pinfo h3{font-size:15px}.buy{font-size:10px;padding:9px 4px}.footer{grid-template-columns:1fr}.section{width:93%}}
+</style>
+</head>
+<body>
+<div class="promo">✦ PREMIUM QUALITY &nbsp; | &nbsp; FAST DELIVERY ALL OVER PAKISTAN &nbsp; | &nbsp; SPECIAL OFFERS ✦</div>
+<header class="header">
+  <div class="topbar">
+    <a class="brand" href="#home"><img class="brandlogo" src="haya-logo.png" alt="Haya Collection luxury gold crescent logo"><span class="brandname" id="brandName" style="display:none">HAYA<small>COLLECTION STORE</small><em>Fashion • Style • Elegance</em></span></a>
+    <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Search for your favorite clothes..." aria-label="Search products"><button>Search</button></form>
+    <div class="tools">
+      <select aria-label="Language" id="language"><option>🌐 English</option><option>اردو</option><option>العربية</option></select>
+      <button class="toolbtn" onclick="showToast('Account feature can be connected to a secure customer login.')">♙ Account</button>
+      <button class="toolbtn" onclick="showWishlist()">♡ Wishlist <span class="count" id="wishCount">0</span></button>
+      <button class="toolbtn" onclick="openCart()">🛒 Cart <span class="count" id="cartCount">0</span></button>
+    </div>
+  </div>
+  <nav class="nav">
+    <a href="#home">⌂ Home</a><a href="#categories">Men</a><a href="#categories">Women</a><a href="#categories">Kids</a><a href="#products">❄ Winter Collection</a><a href="#products">🔥 Sale</a><a href="#products">⭐ New Arrivals</a><a href="#benefits">🎁 Offers</a><a href="#footer">☏ Support</a><a href="#footer">☏ Chat with Seller</a>
+    <button class="dashboard" onclick="openSeller()">♛ My Dashboard⌄</button>
+  </nav>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="heroSide left">Dress<br>your dreams…</div>
+  <div class="heroCenter"><img src="haya-logo.png" alt="Haya Collection" style="width:min(100%,560px);max-height:210px;object-fit:contain;filter:drop-shadow(0 8px 18px #d99a27aa)"><div class="tagline">Fashion • Style • Elegance</div><div class="ribbon">Premium Quality | Best Prices | Fast Delivery</div><br><a class="goldbtn" href="#products">Shop Now&nbsp; →</a></div>
+  <div class="heroSide right">Style that<br>speaks for you</div>
+</section>
+<section class="benefits" id="benefits">
+  <div class="benefit"><span>🎁</span><b>Free Delivery</b>All Over Pakistan</div><div class="benefit"><span>🛡️</span><b>Secure Shopping</b>Safe & Trusted</div><div class="benefit"><span>↩️</span><b>Easy Returns</b>Ask about return policy</div><div class="benefit"><span>🎧</span><b>24/7 Support</b>We Are Here to Help</div><div class="benefit"><span>🎁</span><b>Special Offers</b>Grab the Best Deals</div>
+</section>
+<section class="section" id="categories">
+  <div class="sectionTitle"><h2>♛ Shop by Category</h2><button class="viewall" onclick="setCategory('All')">View All →</button></div>
+  <div class="categories" id="categoryList">
+    <button class="category" onclick="setCategory('Men')"><img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=300&q=80" alt="Men's wear"><span>Men's Wear</span></button>
+    <button class="category" onclick="setCategory('Women')"><img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=300&q=80" alt="Women's wear"><span>Women's Wear</span></button>
+    <button class="category" onclick="setCategory('Kids')"><img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=300&q=80" alt="Kids wear"><span>Kids Wear</span></button>
+    <button class="category" onclick="setCategory('Shalwar Kameez')"><img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=300&q=80" alt="Traditional wear"><span>Shalwar Kameez</span></button>
+    <button class="category" onclick="setCategory('Winter')"><img src="https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=300&q=80" alt="Winter collection"><span>Winter Collection</span></button>
+    <button class="category" onclick="setCategory('Formal')"><img src="https://images.unsplash.com/photo-1592878904946-b3cd8ae243d0?auto=format&fit=crop&w=300&q=80" alt="Formal wear"><span>Formal Wear</span></button>
+    <button class="category" onclick="setCategory('Casual')"><img src="https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=300&q=80" alt="Casual wear"><span>Casual Wear</span></button>
+    <button class="category" onclick="setCategory('Wedding')"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=300&q=80" alt="Wedding special"><span>Wedding Special</span></button>
+    <button class="category" onclick="setCategory('Accessories')"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=300&q=80" alt="Accessories"><span>Accessories</span></button>
+    <button class="category" onclick="setCategory('Fabrics')"><img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=300&q=80" alt="Fabrics"><span>Fabrics</span></button>
+    <button class="category" onclick="setCategory('Eastern')"><img src="https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=300&q=80" alt="Eastern clothing"><span>Eastern Wear</span></button>
+    <button class="category" onclick="setCategory('Western')"><img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=300&q=80" alt="Western clothing"><span>Western Wear</span></button>
+    <button class="category" onclick="setCategory('Bags')"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=300&q=80" alt="Bags"><span>Bags</span></button>
+    <button class="category" onclick="setCategory('Perfumes')"><img src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=300&q=80" alt="Perfumes"><span>Perfumes</span></button>
+  </div>
+</section>
+<section class="section" id="products">
+  <div class="sectionTitle"><h2>🔥 Trending Products</h2><span id="resultCount" class="hint">Explore our collection</span></div>
+  <div class="filters" id="filters"><button class="filter active" onclick="setCategory('All')">All</button><button class="filter" onclick="setCategory('Men')">Men</button><button class="filter" onclick="setCategory('Women')">Women</button><button class="filter" onclick="setCategory('Kids')">Kids</button><button class="filter" onclick="setCategory('Winter')">Winter</button><button class="filter" onclick="setCategory('Sale')">Sale</button></div>
+  <div class="products" id="productGrid"></div>
+</section>
+</main>
+<footer class="footer" id="footer"><div><h3 id="footerName">HAYA COLLECTION STORE</h3><p>Fashion • Style • Elegance<br>Eastern & Western clothing, fabrics, female clothing, bags and perfumes.<br><span id="shopAddress">Shop #13, Basement, Khanpur Mall, Nawan Kot Chowk, Khanpur.</span></p></div><div><h3>Contact Us</h3><p id="contactLinks">WhatsApp: 03027566517 · 03347373515</p></div><div><h3>Follow Us</h3><p id="socialLinks">Instagram · Facebook · TikTok — add your links in Seller Dashboard.</p><p>© 2026 HAYA COLLECTION STORE</p></div></footer>
+<div class="floatchat"><button onclick="contactSeller()">☏ Chat with Seller</button></div>
+<div class="overlay" id="cartModal" onclick="if(event.target===this)closeModal('cartModal')"><div class="panel"><div class="panelhead"><h2>Your Shopping Cart</h2><button class="close" onclick="closeModal('cartModal')">×</button></div><div id="cartItems"></div><h3 id="cartTotal">Total: Rs. 0</h3><label class="field">Your name<input id="buyerName" placeholder="Enter your name"></label><label class="field">Phone / WhatsApp<input id="buyerPhone" placeholder="03XXXXXXXXX"></label><label class="field">Delivery address<textarea id="buyerAddress" rows="2" placeholder="Full delivery address"></textarea></label><button class="primary" onclick="placeOrder()">PLACE ORDER ON WHATSAPP</button><p class="hint">Orders are sent to the WhatsApp number configured by the seller. No online payment is collected by this demo.</p></div></div>
+<div class="overlay" id="sellerModal" onclick="if(event.target===this)closeModal('sellerModal')"><div class="panel"><div class="panelhead"><h2>♛ Seller Dashboard</h2><button class="close" onclick="closeModal('sellerModal')">×</button></div>
+  <div id="loginArea"><p>Enter your seller password to manage the store.</p><label class="field">Seller password<input id="sellerPassword" type="password" placeholder="Enter password" autocomplete="current-password"></label><button class="primary" onclick="sellerLogin()">LOGIN</button><p class="hint">Demo note: this password check runs in the browser. A real public store needs server-side authentication to keep the dashboard secure.</p></div>
+  <div id="dashboardArea" style="display:none"><h3>Store settings</h3><label class="field">Store name<input id="storeName" value="HAYA COLLECTION STORE"></label><label class="field">Primary WhatsApp number (with country code)<input id="whatsappNumber" placeholder="923027566517"></label><label class="field">Second WhatsApp number<input id="whatsapp2" placeholder="923347373515"></label><label class="field">More WhatsApp numbers (one per line)<textarea id="whatsappExtra" rows="3" placeholder="923XXXXXXXXX&#10;923XXXXXXXXX"></textarea></label><label class="field">Shop address<input id="businessAddress" placeholder="Shop address"></label><label class="field">Instagram profile URL<input id="instagramUrl" placeholder="https://instagram.com/yourpage"></label><label class="field">TikTok profile URL<input id="tiktokUrl" placeholder="https://tiktok.com/@yourpage"></label><label class="field">Facebook page URL<input id="facebookUrl" placeholder="https://facebook.com/yourpage"></label><label class="field">Other social / website link (optional)<input id="otherSocialUrl" placeholder="https://..." ></label><label class="field">Business email<input id="businessEmail" type="email" placeholder="yourshop@example.com"></label><button class="primary" onclick="saveSettings()">SAVE STORE & CONTACT DETAILS</button><hr><h3>Add / Update Product</h3><input id="editId" type="hidden"><label class="field">Product name<input id="productName" placeholder="Product name"></label><div class="grid2"><label class="field">Price (PKR)<input id="productPrice" type="number" min="1" placeholder="3500"></label><label class="field">Discount (%)<input id="productDiscount" type="number" min="0" max="90" value="0"></label></div><label class="field">Category<select id="productCategory"><option>Men</option><option>Women</option><option>Kids</option><option>Shalwar Kameez</option><option>Winter</option><option>Formal</option><option>Casual</option><option>Wedding</option><option>Accessories</option><option>Fabrics</option><option>Eastern</option><option>Western</option><option>Bags</option><option>Perfumes</option></select></label><label class="field">Product description<input id="productDesc" placeholder="Fabric, colour, sizes..."></label><label class="field">Product photo (Gallery or Camera)<input id="productImage" type="file" accept="image/*"></label><p class="hint">Choose any image from Gallery, Photos, Camera or Files. Large images are automatically resized for browser storage; the original upload size is not restricted by this form.</p><button class="primary" onclick="saveProduct()">SAVE PRODUCT</button><button class="secondary" onclick="resetProductForm()">CLEAR FORM</button><hr><h3>Manage Products</h3><div id="manageProducts"></div><button class="secondary" onclick="sellerLogout()">LOG OUT</button></div>
+</div></div>
+<div class="toast" id="toast"></div>
+<script>
+const SELLER_PASSWORD='hayahaya123';
+const DEFAULT_PRODUCTS=[
+{id:1,name:'Premium Black Kurta',category:'Men',price:3990,discount:30,desc:'Elegant embroidered style · Premium fabric',image:'https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=700&q=85'},
+{id:2,name:'Royal Purple Formal Dress',category:'Women',price:7490,discount:25,desc:'Beautiful formal look · Occasion wear',image:'https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=700&q=85'},
+{id:3,name:'Classic Olive Shirt',category:'Men',price:2890,discount:20,desc:'Comfortable everyday shirt',image:'https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=700&q=85'},
+{id:4,name:'Kids Smart Outfit',category:'Kids',price:3290,discount:40,desc:'Smart and comfortable kids wear',image:'https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=700&q=85'},
+{id:5,name:'Blue Embroidered Dress',category:'Women',price:5990,discount:35,desc:'Elegant blue outfit · Special occasion',image:'https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=700&q=85'}
+];
+let products=load('hayaProducts',DEFAULT_PRODUCTS),cart=load('hayaCart',{}),wishlist=load('hayaWishlist',[]),category='All',query='',settings=load('hayaSettings',{name:'HAYA COLLECTION STORE',whatsapp:'923027566517',whatsapp2:'923347373515',whatsappExtra:[],instagram:'',tiktok:'',facebook:'',otherSocial:'',email:'',address:'Shop #13, Basement, Khanpur Mall, Nawan Kot Chowk, Khanpur'});
+function load(k,fallback){try{const v=localStorage.getItem(k);return v?JSON.parse(v):JSON.parse(JSON.stringify(fallback))}catch(e){return JSON.parse(JSON.stringify(fallback))}}
+function persist(){try{localStorage.setItem('hayaProducts',JSON.stringify(products));localStorage.setItem('hayaCart',JSON.stringify(cart));localStorage.setItem('hayaWishlist',JSON.stringify(wishlist));localStorage.setItem('hayaSettings',JSON.stringify(settings));return true}catch(e){console.error('Browser storage error:',e);showToast('Browser storage is full. Try fewer or smaller product photos.');return false}}
+function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function money(n){return 'Rs. '+Number(n||0).toLocaleString('en-PK')}
+function showToast(s){const t=document.getElementById('toast');t.textContent=s;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',2300)}
+function render(){const list=products.filter(p=>(category==='All'||(category==='Sale'?p.discount>0:p.category===category))&&(`${p.name} ${p.category} ${p.desc}`.toLowerCase().includes(query)));document.getElementById('productGrid').innerHTML=list.length?list.map(p=>`<article class="product"><div class="photo"><img src="${safe(p.image)}" alt="${safe(p.name)}" loading="lazy"><span class="discount">-${Number(p.discount)||0}%</span><button class="wish ${wishlist.includes(p.id)?'on':''}" onclick="toggleWish(${p.id})" aria-label="Add to wishlist">${wishlist.includes(p.id)?'♥':'♡'}</button></div><div class="pinfo"><h3>${safe(p.name)}</h3><p>${safe(p.desc||p.category)}</p><span class="price">${money(p.price)}</span>${p.discount?`<span class="oldprice">${money(Math.round(p.price/(1-p.discount/100)))}</span>`:''}<div class="buyrow"><button class="buy" onclick="buyNow(${p.id})"><b><i>BUY NOW</i></b></button><button class="add" onclick="addCart(${p.id})" aria-label="Add to cart">+</button></div></div></article>`).join(''):'<div class="empty">No products found. Try another search or category.</div>';document.getElementById('resultCount').textContent=list.length+' products';document.getElementById('cartCount').textContent=Object.values(cart).reduce((a,b)=>a+b,0);document.getElementById('wishCount').textContent=wishlist.length;document.querySelectorAll('#filters .filter').forEach(b=>b.classList.toggle('active',b.textContent.trim()===(category==='All'?'All':category)));if(document.getElementById('dashboardArea').style.display!=='none')renderManage()}
+function setCategory(c){category=c;render();document.getElementById('products').scrollIntoView({behavior:'smooth'})}
+document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();query=document.getElementById('searchInput').value.trim().toLowerCase();category='All';render();document.getElementById('products').scrollIntoView({behavior:'smooth'})});
+function addCart(id){cart[id]=(cart[id]||0)+1;persist();render();showToast('Added to your cart')}
+function buyNow(id){addCart(id);openCart()}
+function toggleWish(id){wishlist=wishlist.includes(id)?wishlist.filter(x=>x!==id):[...wishlist,id];persist();render();showToast('Wishlist updated')}
+function showWishlist(){const names=products.filter(p=>wishlist.includes(p.id)).map(p=>p.name);alert(names.length?'Your wishlist:\n• '+names.join('\n• '):'Your wishlist is empty.')}
+function openCart(){const modal=document.getElementById('cartModal');modal.style.display='flex';renderCart()}
+function renderCart(){let total=0;const rows=Object.entries(cart).filter(([id,q])=>q>0).map(([id,q])=>{const p=products.find(x=>x.id==id);if(!p)return '';total+=p.price*q;return `<div class="cartline"><span>${safe(p.name)} × ${q}<br><b>${money(p.price*q)}</b></span><span><button onclick="changeQty(${id},-1)">−</button> <button onclick="changeQty(${id},1)">+</button></span></div>`}).join('');document.getElementById('cartItems').innerHTML=rows||'<p>Your cart is empty.</p>';document.getElementById('cartTotal').textContent='Total: '+money(total)}
+function changeQty(id,n){cart[id]=(cart[id]||0)+n;if(cart[id]<=0)delete cart[id];persist();render();renderCart()}
+function placeOrder(){const name=document.getElementById('buyerName').value.trim(),phone=document.getElementById('buyerPhone').value.trim(),address=document.getElementById('buyerAddress').value.trim();const entries=Object.entries(cart).filter(([id,q])=>q>0);if(!entries.length)return showToast('Your cart is empty');if(!name||!phone||!address)return showToast('Please complete your name, phone and address');if(!settings.whatsapp)return showToast('Seller must add a WhatsApp number in dashboard');let total=0,lines=entries.map(([id,q])=>{const p=products.find(x=>x.id==id);if(!p)return '';total+=p.price*q;return `${p.name} x ${q} = ${money(p.price*q)}`}).filter(Boolean);const msg=`HAYA COLLECTION STORE ORDER%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0AAddress: ${encodeURIComponent(address)}%0A%0A${encodeURIComponent(lines.join('\n'))}%0A%0ATotal: ${encodeURIComponent(money(total))}`;window.open(`https://wa.me/${settings.whatsapp.replace(/\D/g,'')}?text=${msg}`,'_blank');cart={};persist();render();renderCart();showToast('Order message prepared')}
+function contactSeller(){const n=[settings.whatsapp,settings.whatsapp2,...(settings.whatsappExtra||[])].find(x=>String(x||'').trim());if(n)window.open('https://wa.me/'+String(n).replace(/\D/g,''),'_blank');else showToast('Seller WhatsApp number is not set yet')}
+function openSeller(){document.getElementById('sellerModal').style.display='flex';document.getElementById('loginArea').style.display='block';document.getElementById('dashboardArea').style.display='none';document.getElementById('sellerPassword').value=''}
+function sellerLogin(){if(document.getElementById('sellerPassword').value!==SELLER_PASSWORD)return showToast('Incorrect seller password');document.getElementById('loginArea').style.display='none';document.getElementById('dashboardArea').style.display='block';document.getElementById('storeName').value=settings.name;document.getElementById('whatsappNumber').value=settings.whatsapp||'';document.getElementById('whatsapp2').value=settings.whatsapp2||'';document.getElementById('instagramUrl').value=settings.instagram||'';document.getElementById('tiktokUrl').value=settings.tiktok||'';document.getElementById('facebookUrl').value=settings.facebook||'';document.getElementById('businessEmail').value=settings.email||'';document.getElementById('whatsappExtra').value=(settings.whatsappExtra||[]).join('\n');document.getElementById('businessAddress').value=settings.address||'';document.getElementById('otherSocialUrl').value=settings.otherSocial||'';renderManage()}
+function sellerLogout(){document.getElementById('loginArea').style.display='block';document.getElementById('dashboardArea').style.display='none';document.getElementById('sellerPassword').value=''}
+function saveSettings(){const n=document.getElementById('storeName').value.trim();if(!n)return showToast('Enter store name');settings.name=n;settings.whatsapp=document.getElementById('whatsappNumber').value.trim();settings.whatsapp2=document.getElementById('whatsapp2').value.trim();settings.instagram=document.getElementById('instagramUrl').value.trim();settings.tiktok=document.getElementById('tiktokUrl').value.trim();settings.facebook=document.getElementById('facebookUrl').value.trim();settings.email=document.getElementById('businessEmail').value.trim();settings.whatsappExtra=document.getElementById('whatsappExtra').value.split(/\n|,/).map(x=>x.trim()).filter(Boolean);settings.address=document.getElementById('businessAddress').value.trim();settings.otherSocial=document.getElementById('otherSocialUrl').value.trim();document.getElementById('footerName').textContent=n;document.title=n+' | Fashion • Style • Elegance';renderContact();if(persist())showToast('Store and contact details saved');else showToast('Details updated for this session, but browser storage is full')}
+function validWebUrl(value){try{const u=new URL(value);return ['https:','http:'].includes(u.protocol)?u.href:''}catch(e){return ''}}
+function renderContact(){const nums=[settings.whatsapp,settings.whatsapp2,...(settings.whatsappExtra||[])].map(x=>String(x||'').trim()).filter(Boolean);const contacts=nums.map((n,i)=>`<a href="https://wa.me/${n.replace(/\D/g,'')}" target="_blank" rel="noopener">WhatsApp ${i+1}: ${safe(n)}</a>`);if(settings.email)contacts.push(`<a href="mailto:${safe(settings.email)}">Email: ${safe(settings.email)}</a>`);document.getElementById('contactLinks').innerHTML=contacts.join('<br>')||'Contact details coming soon';const socials=[['Instagram',settings.instagram],['TikTok',settings.tiktok],['Facebook',settings.facebook],['Website / Other',settings.otherSocial]].map(([name,url])=>[name,validWebUrl(url)]).filter(x=>x[1]);document.getElementById('socialLinks').innerHTML=socials.map(([name,url])=>`<a href="${safe(url)}" target="_blank" rel="noopener noreferrer">${name}</a>`).join(' · ')||'Add social links in Seller Dashboard.';const addr=document.getElementById('shopAddress');if(addr)addr.textContent=settings.address||'Shop address can be updated in Seller Dashboard.';}
+async function saveProduct(){
+  const id=document.getElementById('editId').value;
+  const name=document.getElementById('productName').value.trim();
+  const price=Number(document.getElementById('productPrice').value);
+  const file=document.getElementById('productImage').files[0];
+  const discount=Math.min(90,Math.max(0,Number(document.getElementById('productDiscount').value)||0));
+  if(!name||!price)return showToast('Enter product name and price');
+  if(file && !file.type.startsWith('image/'))return showToast('Please choose a valid image file');
+
+  const old=products.find(p=>p.id==id);
+  let image=old?.image||'';
+  if(file){
+    try{
+      showToast('Preparing your product photo…');
+      image=await prepareImage(file);
+    }catch(err){
+      console.error('Image processing failed:',err);
+      return showToast('Could not open this image. Try another photo format.');
+    }
+  }
+  if(!image)return showToast('Please select a product photo');
+
+  const product={id:id?Number(id):Date.now(),name,price,discount,
+    category:document.getElementById('productCategory').value,
+    desc:document.getElementById('productDesc').value.trim(),image};
+
+  if(old)products=products.map(x=>x.id==id?product:x);
+  else products.unshift(product);
+
+  if(!persist()){
+    if(old)products=products.map(x=>x.id==id?old:x);
+    else products=products.filter(x=>x.id!==product.id);
+    return showToast('Browser storage is full. Remove an old product or choose a smaller photo.');
+  }
+  resetProductForm();
+  render();
+renderContact();
+  showToast(old?'Product updated':'Product added successfully');
+}
+
+/* Accepts large source photos and creates a browser-friendly copy.
+   There is no fixed upload-size rejection limit in the form. */
+async function prepareImage(file){
+  const maxSide=1200;
+  let bitmap;
+  if('createImageBitmap' in window){
+    bitmap=await createImageBitmap(file);
+  }else{
+    bitmap=await new Promise((resolve,reject)=>{
+      const reader=new FileReader();
+      reader.onerror=()=>reject(new Error('File could not be read'));
+      reader.onload=()=>{
+        const img=new Image();
+        img.onload=()=>resolve(img);
+        img.onerror=()=>reject(new Error('Image could not be decoded'));
+        img.src=reader.result;
+      };
+      reader.readAsDataURL(file);
+    });
+  }
+
+  const width=bitmap.width||bitmap.naturalWidth;
+  const height=bitmap.height||bitmap.naturalHeight;
+  if(!width||!height)throw new Error('Invalid image dimensions');
+
+  const scale=Math.min(1,maxSide/Math.max(width,height));
+  const canvas=document.createElement('canvas');
+  canvas.width=Math.max(1,Math.round(width*scale));
+  canvas.height=Math.max(1,Math.round(height*scale));
+  const ctx=canvas.getContext('2d');
+  if(!ctx)throw new Error('Canvas is unavailable');
+  ctx.fillStyle='#ffffff';
+  ctx.fillRect(0,0,canvas.width,canvas.height);
+  ctx.drawImage(bitmap,0,0,canvas.width,canvas.height);
+  if(bitmap.close)bitmap.close();
+
+  /* JPEG conversion significantly reduces very large camera/gallery files. */
+  let quality=0.74;
+  let dataUrl=canvas.toDataURL('image/jpeg',quality);
+  while(dataUrl.length>480000 && quality>0.42){
+    quality-=0.07;
+    dataUrl=canvas.toDataURL('image/jpeg',quality);
+  }
+  canvas.width=1;canvas.height=1;
+  return dataUrl;
+}
+function resetProductForm(){['editId','productName','productPrice','productDesc','productImage'].forEach(id=>document.getElementById(id).value='');document.getElementById('productDiscount').value=0}
+function editProduct(id){const p=products.find(x=>x.id===id);if(!p)return;document.getElementById('editId').value=p.id;document.getElementById('productName').value=p.name;document.getElementById('productPrice').value=p.price;document.getElementById('productDiscount').value=p.discount||0;document.getElementById('productCategory').value=p.category;document.getElementById('productDesc').value=p.desc||'';document.getElementById('productImage').value='';document.getElementById('productName').scrollIntoView({behavior:'smooth',block:'center'})}
+function deleteProduct(id){if(!confirm('Delete this product?'))return;products=products.filter(p=>p.id!==id);delete cart[id];wishlist=wishlist.filter(x=>x!==id);persist();render();showToast('Product deleted')}
+function renderManage(){document.getElementById('manageProducts').innerHTML=products.map(p=>`<div class="cartline"><span><b>${safe(p.name)}</b><br>${money(p.price)} · ${safe(p.category)}</span><span><button onclick="editProduct(${p.id})">Edit</button> <button onclick="deleteProduct(${p.id})">Delete</button></span></div>`).join('')||'<p>No products yet.</p>'}
+function closeModal(id){document.getElementById(id).style.display='none'}
+render();
+renderContact();
+</script>
+</body>
+</html>
